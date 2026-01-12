@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-background text-primary font-mono overflow-x-hidden selection:bg-primary selection:text-background;
+  }
+}
+
+@layer utilities {
+  /* Utilities removed: noise animation */
+}
