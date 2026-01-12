@@ -23,10 +23,6 @@ The Contact section is more than just a form—it's a secured transmission chann
 -   **Video Logs**: Embedded YouTube section using `youtube-nocookie` for privacy-first viewing without tracking errors.
 -   **Project Grid**: Responsive cards with hover states, direct GitHub links, and tech stack tags.
 
-### 📱 Responsive Design
--   **Mobile-First**: Fully responsive layout that adapts to all screen sizes.
--   **Smart Layouts**: Hero section reorders content on mobile (Photo → Name) for better UX.
-
 ---
 
 ## 🛠️ Tech Stack
